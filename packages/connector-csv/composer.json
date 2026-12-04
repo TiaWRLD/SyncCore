@@ -1,0 +1,6 @@
+{
+  "name": "synccore/connector-csv",
+  "type": "library",
+  "require": { "php": ">=8.3", "synccore/core": "@dev" },
+  "autoload": { "psr-4": { "SyncCore\\Connector\\Csv\\": "src/" } }
+}
